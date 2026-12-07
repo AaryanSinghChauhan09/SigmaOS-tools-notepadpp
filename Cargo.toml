@@ -3,7 +3,6 @@ name = "sigmaos_tools_notepadpp"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS tools-notepadpp component"
 description = "Notepad++ editor compatibility bridge, Scintilla lexer integration, and plugin protocol handler"
 
 [lib]
