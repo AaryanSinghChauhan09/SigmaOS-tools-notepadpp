@@ -12,11 +12,18 @@ pub struct NotepadppBuffer {
 
 impl NotepadppBuffer {
     pub fn new(text: impl Into<String>) -> Self {
-        Self { text: text.into(), tokens: Vec::new() }
+        Self {
+            text: text.into(),
+            tokens: Vec::new(),
+        }
     }
 
     pub fn add_token(&mut self, start: usize, length: usize, token_type: u32) {
-        self.tokens.push(LexerToken { start, length, token_type });
+        self.tokens.push(LexerToken {
+            start,
+            length,
+            token_type,
+        });
     }
 }
 
