@@ -8,16 +8,16 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-tools-notepadpp
 - **Description:** No GitHub description is set; component scope remains unclassified.
-- **Implementation:** Rust crate — 1 source file(s), ~43 LOC
+- **Implementation:** Rust crate — 1 source file(s), ~443 LOC
 - **Language:** rust · **Maturity:** Production
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
+- **Last commit:** notepadpp: real editor buffer — lexer, search/replace, positions (2026-12-09)
 - **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-tools-notepadpp.git
-- **Unpushed commits:** 13
+- **Unpushed commits:** 15
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** notepadpp-plugin-bridge, scintilla-lexer-adapter
