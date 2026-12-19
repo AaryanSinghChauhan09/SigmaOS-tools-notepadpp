@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-notepadpp-maintenance
-description: Maintain SigmaOS-tools-notepadpp (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-tools-notepadpp (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-tools-notepadpp Maintenance & Parity Skill
