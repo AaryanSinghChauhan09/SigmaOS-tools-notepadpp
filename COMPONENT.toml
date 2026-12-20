@@ -3,7 +3,7 @@ name = "SigmaOS-tools-notepadpp"
 tier = 3
 stability = "stable"
 language = "rust"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "> Notepad++ — Text Editor — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem"
 upstream = []
 
 [contract]
