@@ -4,7 +4,7 @@
 
 ## Component contract
 
-- **Provides:** notepadpp-plugin-bridge, scintilla-lexer-adapter
+- **Provides:** `notepadpp-plugin-bridge`, `scintilla-lexer-adapter`
 - **Maturity:** Production
 - **Language:** rust
 
