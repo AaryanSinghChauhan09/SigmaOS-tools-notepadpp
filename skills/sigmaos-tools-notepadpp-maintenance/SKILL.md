@@ -19,18 +19,18 @@ Use this skill whenever modifying `SigmaOS-tools-notepadpp` code, tests, manifes
 | **Category** | Utilities |
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
-| **Tier** | Not recorded |
+| **Tier** | Tier 3 |
 | **Provides** | "notepadpp-plugin-bridge", "scintilla-lexer-adapter" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Implemented — see STATUS.md
+- **Maturity:** Production
+- **Test Evidence:** Unit tested (AAA pattern)
+- **Next Milestone:** Ecosystem integration
+- **CI Workflows:** ci.yml
+- **Git State:** `main` @ 3779ab4; uncommitted changes present
 
 ## 3. Rules & Guidelines
 
