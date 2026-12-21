@@ -1,6 +1,6 @@
 # SigmaOS-tools-notepadpp Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+> Notepad++ — Text Editor — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem
 
 ## Component contract
 
