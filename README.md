@@ -6,6 +6,10 @@
 - **Tests:** none detected
 - **Provides:** `notepadpp-plugin-bridge`, `scintilla-lexer-adapter`
 
+## Status
+
+**consolidated**
+
 ## Next milestone
 
 Ecosystem integration
