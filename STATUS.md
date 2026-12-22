@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** > Notepad++ — Text Editor — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem.
+- **Description:** Notepad++ editor compatibility bridge — Scintilla lexer integration and plugin protocol handler
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-tools-notepadpp` · Version `0.1.0` · Kind `text_editor` · Category `Text Editors`
 - **Declared Maturity:** `Production` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

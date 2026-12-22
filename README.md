@@ -1,6 +1,6 @@
 # SigmaOS-tools-notepadpp
 
-- **Description:** > Notepad++ — Text Editor — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem
+- **Description:** Notepad++ editor compatibility bridge — Scintilla lexer integration and plugin protocol handler
 - **Language:** rust · **Maturity:** Production
 - **Implementation:** Rust crate — 1 source file(s), ~443 non-empty LOC
 - **Tests:** none detected

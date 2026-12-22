@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-tools-notepadpp
-- **Description:** > Notepad++ — Text Editor — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem
+- **Description:** Notepad++ editor compatibility bridge — Scintilla lexer integration and plugin protocol handler
 - **Implementation:** Rust — 1 source file(s), ~443 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Production
 - **Tests:** no `tests/` dir · **CI workflows:** 1
