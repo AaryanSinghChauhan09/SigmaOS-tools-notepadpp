@@ -4,6 +4,7 @@ tier = 3
 stability = "stable"
 language = "rust"
 description = "Notepad++ editor compatibility bridge — Scintilla lexer integration and plugin protocol handler"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
