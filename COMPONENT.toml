@@ -11,7 +11,7 @@ provides = ['notepadpp-plugin-bridge', 'scintilla-lexer-adapter']
 depends_on = []
 
 [maturity]
-status = "Production"
+status = "Consolidated"
 test_evidence = "Unit tested (AAA pattern)"
 next_milestone = "Ecosystem integration"
 
